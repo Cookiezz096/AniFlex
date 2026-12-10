@@ -5,6 +5,10 @@
       "destination": "/api/animedoc?endpoint=$1"
     },
     {
+      "source": "/api/hianime/(.*)",
+      "destination": "/api/hianime?endpoint=$1"
+    },
+    {
       "source": "/((?!api/).*)",
       "destination": "/index.html"
     }
