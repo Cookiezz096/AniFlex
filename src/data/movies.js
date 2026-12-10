@@ -1,0 +1,62 @@
+export const movieCategories = [
+  {
+    title: "Trending Now",
+    movies: [
+      {
+        id: 1,
+        title: "Full Clearing Another World",
+        rating: "98% Match",
+        maturity: "TV-14",
+        duration: "12 Ep",
+        year: "2024",
+        backdrop: "https://unsplash.com",
+        desc: "A high schooler is reincarnated into a fantasy world under a minor goddess.",
+      },
+      {
+        id: 2,
+        title: "Cyberpunk: Edgerunners S2",
+        rating: "99% Match",
+        maturity: "TV-MA",
+        duration: "10 Ep",
+        year: "2026",
+        backdrop: "https://unsplash.com",
+        desc: "A street kid trying to survive in a technology and body modification-obsessed city.",
+      },
+      {
+        id: 3,
+        title: "The Apothecary Diaries S3",
+        rating: "95% Match",
+        maturity: "TV-PG",
+        duration: "24 Ep",
+        year: "2025",
+        backdrop: "https://unsplash.com",
+        desc: "A young court lady solves mysteries inside the imperial palace using her pharmaceutical knowledge.",
+      },
+    ],
+  },
+  {
+    title: "Action & Adventure",
+    movies: [
+      {
+        id: 4,
+        title: "Overgeared",
+        rating: "92% Match",
+        maturity: "TV-14",
+        duration: "12 Ep",
+        year: "2024",
+        backdrop: "https://unsplash.com",
+        desc: "The legendary journey of a low-ranking VR gamer who stumbles onto a broken item craft creator class.",
+      },
+      {
+        id: 5,
+        title: "Steel Ball Run",
+        rating: "97% Match",
+        maturity: "TV-MA",
+        duration: "24 Ep",
+        year: "2026",
+        backdrop: "https://unsplash.com",
+        desc: "An epic race across the American continent filled with stand users and bounty hunters.",
+      },
+    ],
+  },
+];

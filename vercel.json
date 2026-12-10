@@ -1,0 +1,12 @@
+{
+  "rewrites": [
+    {
+      "source": "/api/animedoc/(.*)",
+      "destination": "/api/animedoc?endpoint=$1"
+    },
+    {
+      "source": "/((?!api/).*)",
+      "destination": "/index.html"
+    }
+  ]
+}
